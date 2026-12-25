@@ -1,6 +1,6 @@
 # Privacy policy for Reclaim
 
-**Developer:** Rishi Kale. **Contact:** [hrishikesh.dev88@gmail.com](mailto:hrishikesh.dev88@gmail.com). **Last updated:** 25 December 2026.
+**Made by:** Rishi Kale. **Published on Google Play by:** Kalpesh Mahajan. **Contact:** [hrishikesh.dev88@gmail.com](mailto:hrishikesh.dev88@gmail.com). **Last updated:** 25 December 2026.
 
 This policy covers the Android app Reclaim (`com.hrishikesh.reclaim`).
 
